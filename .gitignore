@@ -1,0 +1,16 @@
+build/
+.dart_tool/
+.idea/
+.gradle/
+android/.gradle/
+android/build/
+ios/Pods/
+*.apk
+*.aab
+*.log
+*.zip
+*.7z
+*.rar
+venv/
+__pycache__/
+*.pyc
